@@ -1,0 +1,25 @@
+These mini projects address practical needs across education, campus services, 
+businesses and community activities. 
+Each team of 4–5 students will develop an application to manage records, coordinate 
+activities or simplify routine work. The same project will be developed across all four 
+phases. Use sample data so the project can be demonstrated without institutional 
+records or live services. 
+Phase 1. Procedural programming. Due by the end of next week. Build a menu-driven 
+program using functions, loops, conditionals and suitable data structures. Demonstrate 
+the three core operations in your project statement. 
+Phase 2. Object-oriented programming. Refactor the program into classes with clear 
+responsibilities. Use composition or inheritance where it fits your design. Demonstrate 
+the same operations through the menu. 
+Phase 3. Error handling. Validate inputs and handle expected failures such as missing 
+records, duplicate entries and invalid transactions. Test normal cases, boundary cases 
+and failure cases. 
+Phase 4. Flask front end. Build a browser interface with routes, HTML templates and 
+forms. Connect the forms to the Python classes and display results and validation 
+messages on the web pages.
+
+
+
+our project name is -- 3 
+Workshop Registration System. Participants register for workshops with 
+limited seats. When a booking is cancelled, the next person on the waiting 
+list is offered the place. 
